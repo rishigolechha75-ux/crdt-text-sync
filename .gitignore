@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/app.js
+public/app.js.map
+data/
+*.log
+.DS_Store
+coverage/

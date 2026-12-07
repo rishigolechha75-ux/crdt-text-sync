@@ -1,0 +1,31 @@
+{
+  "name": "crdt-text-sync",
+  "version": "1.0.0",
+  "description": "Collaborative text editing with sequence CRDTs (Fugue and RGA) built from scratch, plus a causal sync server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rishi Golechha",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "build:client": "esbuild src/client/main.ts --bundle --format=esm --target=es2022 --outfile=public/app.js --sourcemap",
+    "start": "npm run build:client && tsx src/server/main.ts",
+    "data": "tsx scripts/fetch-trace.ts",
+    "bench": "tsx bench/run-all.ts"
+  },
+  "dependencies": {
+    "ws": "8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/ws": "8.5.13",
+    "esbuild": "0.24.2",
+    "fast-check": "3.23.2",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3",
+    "vitest": "2.1.8",
+    "yjs": "13.6.21"
+  }
+}
