@@ -91,6 +91,13 @@ export class Reader {
     this.n += len;
     return s;
   }
+  /** The next `len` bytes. */
+  take(len: number): Uint8Array {
+    if (this.n + len > this.buf.length) throw new Error("truncated message");
+    const b = this.buf.subarray(this.n, this.n + len);
+    this.n += len;
+    return b;
+  }
   rest(): Uint8Array {
     const r = this.buf.subarray(this.n);
     this.n = this.buf.length;
