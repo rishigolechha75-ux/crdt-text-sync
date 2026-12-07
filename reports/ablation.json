@@ -1,0 +1,54 @@
+{
+  "env": {
+    "node": "v22.18.0",
+    "platform": "darwin arm64",
+    "cpu": "Apple M5",
+    "heapMeasured": true,
+    "quick": false,
+    "date": "2026-12-07"
+  },
+  "rows": [
+    {
+      "trace": "sveltecomponent",
+      "blockSize": 16,
+      "localMs": 249.12,
+      "correct": true
+    },
+    {
+      "trace": "sveltecomponent",
+      "blockSize": 64,
+      "localMs": 67,
+      "correct": true
+    },
+    {
+      "trace": "sveltecomponent",
+      "blockSize": 256,
+      "localMs": 43.43,
+      "correct": true
+    },
+    {
+      "trace": "sveltecomponent",
+      "blockSize": 512,
+      "localMs": 66.43,
+      "correct": true
+    },
+    {
+      "trace": "sveltecomponent",
+      "blockSize": 1024,
+      "localMs": 76.58,
+      "correct": true
+    },
+    {
+      "trace": "sveltecomponent",
+      "blockSize": 4096,
+      "localMs": 274.64,
+      "correct": true
+    },
+    {
+      "trace": "sveltecomponent",
+      "blockSize": 1000000000,
+      "localMs": 3073.01,
+      "correct": true
+    }
+  ]
+}

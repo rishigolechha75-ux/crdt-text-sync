@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="682" viewBox="0 0 760 682" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="#fbfaf6"/>
+<text x="16" y="24" font-size="15" font-weight="600" fill="#1d2a28">Concurrent words split apart (% of trials, lower is better)</text>
+<rect x="16" y="33" width="10" height="10" fill="#0f766e"/><text x="30" y="42" fill="#3b4a47">fugue</text>
+<rect x="75" y="33" width="10" height="10" fill="#c2410c"/><text x="89" y="42" fill="#3b4a47">rga</text>
+<rect x="120" y="33" width="10" height="10" fill="#6b7280"/><text x="134" y="42" fill="#3b4a47">yjs</text>
+<text x="142" y="81" text-anchor="end" fill="#1d2a28">forward, 2 users</text>
+<rect x="150" y="50" width="1.0" height="14" rx="2" fill="#0f766e"/><text x="156" y="61" fill="#3b4a47">0 %</text>
+<rect x="150" y="68" width="1.0" height="14" rx="2" fill="#c2410c"/><text x="156" y="79" fill="#3b4a47">0 %</text>
+<rect x="150" y="86" width="1.0" height="14" rx="2" fill="#6b7280"/><text x="156" y="97" fill="#3b4a47">0 %</text>
+<text x="142" y="149" text-anchor="end" fill="#1d2a28">forward, 3 users</text>
+<rect x="150" y="118" width="1.0" height="14" rx="2" fill="#0f766e"/><text x="156" y="129" fill="#3b4a47">0 %</text>
+<rect x="150" y="136" width="1.0" height="14" rx="2" fill="#c2410c"/><text x="156" y="147" fill="#3b4a47">0 %</text>
+<rect x="150" y="154" width="1.0" height="14" rx="2" fill="#6b7280"/><text x="156" y="165" fill="#3b4a47">0 %</text>
+<text x="142" y="217" text-anchor="end" fill="#1d2a28">forward, 4 users</text>
+<rect x="150" y="186" width="1.0" height="14" rx="2" fill="#0f766e"/><text x="156" y="197" fill="#3b4a47">0 %</text>
+<rect x="150" y="204" width="1.0" height="14" rx="2" fill="#c2410c"/><text x="156" y="215" fill="#3b4a47">0 %</text>
+<rect x="150" y="222" width="1.0" height="14" rx="2" fill="#6b7280"/><text x="156" y="233" fill="#3b4a47">0 %</text>
+<text x="142" y="285" text-anchor="end" fill="#1d2a28">backward, 2 users</text>
+<rect x="150" y="254" width="1.0" height="14" rx="2" fill="#0f766e"/><text x="156" y="265" fill="#3b4a47">0 %</text>
+<rect x="150" y="272" width="520.0" height="14" rx="2" fill="#c2410c"/><text x="675" y="283" fill="#3b4a47">100 %</text>
+<rect x="150" y="290" width="1.0" height="14" rx="2" fill="#6b7280"/><text x="156" y="301" fill="#3b4a47">0 %</text>
+<text x="142" y="353" text-anchor="end" fill="#1d2a28">backward, 3 users</text>
+<rect x="150" y="322" width="1.0" height="14" rx="2" fill="#0f766e"/><text x="156" y="333" fill="#3b4a47">0 %</text>
+<rect x="150" y="340" width="520.0" height="14" rx="2" fill="#c2410c"/><text x="675" y="351" fill="#3b4a47">100 %</text>
+<rect x="150" y="358" width="1.0" height="14" rx="2" fill="#6b7280"/><text x="156" y="369" fill="#3b4a47">0 %</text>
+<text x="142" y="421" text-anchor="end" fill="#1d2a28">backward, 4 users</text>
+<rect x="150" y="390" width="1.0" height="14" rx="2" fill="#0f766e"/><text x="156" y="401" fill="#3b4a47">0 %</text>
+<rect x="150" y="408" width="520.0" height="14" rx="2" fill="#c2410c"/><text x="675" y="419" fill="#3b4a47">100 %</text>
+<rect x="150" y="426" width="1.0" height="14" rx="2" fill="#6b7280"/><text x="156" y="437" fill="#3b4a47">0 %</text>
+<text x="142" y="489" text-anchor="end" fill="#1d2a28">random, 2 users</text>
+<rect x="150" y="458" width="1.0" height="14" rx="2" fill="#0f766e"/><text x="156" y="469" fill="#3b4a47">0 %</text>
+<rect x="150" y="476" width="456.0" height="14" rx="2" fill="#c2410c"/><text x="611.04" y="487" fill="#3b4a47">87.7 %</text>
+<rect x="150" y="494" width="1.0" height="14" rx="2" fill="#6b7280"/><text x="156" y="505" fill="#3b4a47">0 %</text>
+<text x="142" y="557" text-anchor="end" fill="#1d2a28">random, 3 users</text>
+<rect x="150" y="526" width="1.0" height="14" rx="2" fill="#0f766e"/><text x="156" y="537" fill="#3b4a47">0 %</text>
+<rect x="150" y="544" width="511.2" height="14" rx="2" fill="#c2410c"/><text x="666.16" y="555" fill="#3b4a47">98.3 %</text>
+<rect x="150" y="562" width="1.0" height="14" rx="2" fill="#6b7280"/><text x="156" y="573" fill="#3b4a47">0 %</text>
+<text x="142" y="625" text-anchor="end" fill="#1d2a28">random, 4 users</text>
+<rect x="150" y="594" width="1.0" height="14" rx="2" fill="#0f766e"/><text x="156" y="605" fill="#3b4a47">0 %</text>
+<rect x="150" y="612" width="518.4" height="14" rx="2" fill="#c2410c"/><text x="673.44" y="623" fill="#3b4a47">99.7 %</text>
+<rect x="150" y="630" width="1.0" height="14" rx="2" fill="#6b7280"/><text x="156" y="641" fill="#3b4a47">0 %</text>
+</svg>

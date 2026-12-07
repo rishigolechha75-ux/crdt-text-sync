@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="410" viewBox="0 0 760 410" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="#fbfaf6"/>
+<text x="16" y="24" font-size="15" font-weight="600" fill="#1d2a28">Heap retained by the finished document (MB, log scale)</text>
+<rect x="16" y="33" width="10" height="10" fill="#0f766e"/><text x="30" y="42" fill="#3b4a47">fugue</text>
+<rect x="75" y="33" width="10" height="10" fill="#c2410c"/><text x="89" y="42" fill="#3b4a47">rga</text>
+<rect x="120" y="33" width="10" height="10" fill="#6b7280"/><text x="134" y="42" fill="#3b4a47">yjs</text>
+<text x="142" y="81" text-anchor="end" fill="#1d2a28">automerge-paper</text>
+<rect x="150" y="50" width="503.4" height="14" rx="2" fill="#0f766e"/><text x="658.3684707279174" y="61" fill="#3b4a47">105.89 MB</text>
+<rect x="150" y="68" width="464.8" height="14" rx="2" fill="#c2410c"/><text x="619.8121881878112" y="79" fill="#3b4a47">62.11 MB</text>
+<rect x="150" y="86" width="256.9" height="14" rx="2" fill="#6b7280"/><text x="411.94956732387095" y="97" fill="#3b4a47">3.5 MB</text>
+<text x="142" y="149" text-anchor="end" fill="#1d2a28">seph-blog1</text>
+<rect x="150" y="118" width="520.0" height="14" rx="2" fill="#0f766e"/><text x="675" y="129" fill="#3b4a47">133.29 MB</text>
+<rect x="150" y="136" width="485.1" height="14" rx="2" fill="#c2410c"/><text x="640.1451780276496" y="147" fill="#3b4a47">82.29 MB</text>
+<rect x="150" y="154" width="270.6" height="14" rx="2" fill="#6b7280"/><text x="425.6405687543416" y="165" fill="#3b4a47">4.23 MB</text>
+<text x="142" y="217" text-anchor="end" fill="#1d2a28">sveltecomponent</text>
+<rect x="150" y="186" width="462.5" height="14" rx="2" fill="#0f766e"/><text x="617.4707343659554" y="197" fill="#3b4a47">60.13 MB</text>
+<rect x="150" y="204" width="428.4" height="14" rx="2" fill="#c2410c"/><text x="583.4235987747923" y="215" fill="#3b4a47">37.54 MB</text>
+<rect x="150" y="222" width="183.1" height="14" rx="2" fill="#6b7280"/><text x="338.11352048145204" y="233" fill="#3b4a47">1.26 MB</text>
+<text x="142" y="285" text-anchor="end" fill="#1d2a28">clownschool_flat</text>
+<rect x="150" y="254" width="345.5" height="14" rx="2" fill="#0f766e"/><text x="500.4540950233734" y="265" fill="#3b4a47">11.91 MB</text>
+<rect x="150" y="272" width="301.1" height="14" rx="2" fill="#c2410c"/><text x="456.1302432062773" y="283" fill="#3b4a47">6.45 MB</text>
+<rect x="150" y="290" width="185.9" height="14" rx="2" fill="#6b7280"/><text x="340.92598755771155" y="301" fill="#3b4a47">1.31 MB</text>
+<text x="142" y="353" text-anchor="end" fill="#1d2a28">friendsforever_flat</text>
+<rect x="150" y="322" width="348.8" height="14" rx="2" fill="#0f766e"/><text x="503.7747708790482" y="333" fill="#3b4a47">12.47 MB</text>
+<rect x="150" y="340" width="304.4" height="14" rx="2" fill="#c2410c"/><text x="459.41586732704064" y="351" fill="#3b4a47">6.75 MB</text>
+<rect x="150" y="358" width="50.1" height="14" rx="2" fill="#6b7280"/><text x="205.09463632149348" y="369" fill="#3b4a47">0.2 MB</text>
+</svg>

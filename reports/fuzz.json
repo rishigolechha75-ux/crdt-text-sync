@@ -1,0 +1,30 @@
+{
+  "env": {
+    "node": "v22.18.0",
+    "platform": "darwin arm64",
+    "cpu": "Apple M5",
+    "heapMeasured": true,
+    "quick": false,
+    "date": "2026-12-07"
+  },
+  "rows": [
+    {
+      "algorithm": "fugue",
+      "sessions": 1000,
+      "stepsPerSession": 150,
+      "totalOps": 229293,
+      "totalDeliveries": 51084,
+      "converged": 1000,
+      "failingSeeds": []
+    },
+    {
+      "algorithm": "rga",
+      "sessions": 1000,
+      "stepsPerSession": 150,
+      "totalOps": 228709,
+      "totalDeliveries": 51322,
+      "converged": 1000,
+      "failingSeeds": []
+    }
+  ]
+}

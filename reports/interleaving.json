@@ -1,0 +1,229 @@
+{
+  "env": {
+    "node": "v22.18.0",
+    "platform": "darwin arm64",
+    "cpu": "Apple M5",
+    "heapMeasured": true,
+    "quick": false,
+    "date": "2026-12-07"
+  },
+  "wordLength": 8,
+  "rows": [
+    {
+      "impl": "fugue",
+      "style": "forward",
+      "users": 2,
+      "trials": 300,
+      "meanRuns": 2,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "rga",
+      "style": "forward",
+      "users": 2,
+      "trials": 300,
+      "meanRuns": 2,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "yjs",
+      "style": "forward",
+      "users": 2,
+      "trials": 300,
+      "meanRuns": 2,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "fugue",
+      "style": "forward",
+      "users": 3,
+      "trials": 300,
+      "meanRuns": 3,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "rga",
+      "style": "forward",
+      "users": 3,
+      "trials": 300,
+      "meanRuns": 3,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "yjs",
+      "style": "forward",
+      "users": 3,
+      "trials": 300,
+      "meanRuns": 3,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "fugue",
+      "style": "forward",
+      "users": 4,
+      "trials": 300,
+      "meanRuns": 4,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "rga",
+      "style": "forward",
+      "users": 4,
+      "trials": 300,
+      "meanRuns": 4,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "yjs",
+      "style": "forward",
+      "users": 4,
+      "trials": 300,
+      "meanRuns": 4,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "fugue",
+      "style": "backward",
+      "users": 2,
+      "trials": 300,
+      "meanRuns": 2,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "rga",
+      "style": "backward",
+      "users": 2,
+      "trials": 300,
+      "meanRuns": 16,
+      "interleavedPct": 100
+    },
+    {
+      "impl": "yjs",
+      "style": "backward",
+      "users": 2,
+      "trials": 300,
+      "meanRuns": 2,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "fugue",
+      "style": "backward",
+      "users": 3,
+      "trials": 300,
+      "meanRuns": 3,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "rga",
+      "style": "backward",
+      "users": 3,
+      "trials": 300,
+      "meanRuns": 24,
+      "interleavedPct": 100
+    },
+    {
+      "impl": "yjs",
+      "style": "backward",
+      "users": 3,
+      "trials": 300,
+      "meanRuns": 3,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "fugue",
+      "style": "backward",
+      "users": 4,
+      "trials": 300,
+      "meanRuns": 4,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "rga",
+      "style": "backward",
+      "users": 4,
+      "trials": 300,
+      "meanRuns": 32,
+      "interleavedPct": 100
+    },
+    {
+      "impl": "yjs",
+      "style": "backward",
+      "users": 4,
+      "trials": 300,
+      "meanRuns": 4,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "fugue",
+      "style": "random",
+      "users": 2,
+      "trials": 300,
+      "meanRuns": 2,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "rga",
+      "style": "random",
+      "users": 2,
+      "trials": 300,
+      "meanRuns": 4.13,
+      "interleavedPct": 87.7
+    },
+    {
+      "impl": "yjs",
+      "style": "random",
+      "users": 2,
+      "trials": 300,
+      "meanRuns": 2,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "fugue",
+      "style": "random",
+      "users": 3,
+      "trials": 300,
+      "meanRuns": 3,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "rga",
+      "style": "random",
+      "users": 3,
+      "trials": 300,
+      "meanRuns": 7.04,
+      "interleavedPct": 98.3
+    },
+    {
+      "impl": "yjs",
+      "style": "random",
+      "users": 3,
+      "trials": 300,
+      "meanRuns": 3,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "fugue",
+      "style": "random",
+      "users": 4,
+      "trials": 300,
+      "meanRuns": 4,
+      "interleavedPct": 0
+    },
+    {
+      "impl": "rga",
+      "style": "random",
+      "users": 4,
+      "trials": 300,
+      "meanRuns": 9.98,
+      "interleavedPct": 99.7
+    },
+    {
+      "impl": "yjs",
+      "style": "random",
+      "users": 4,
+      "trials": 300,
+      "meanRuns": 4,
+      "interleavedPct": 0
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "env": {
+    "node": "v22.18.0",
+    "platform": "darwin arm64",
+    "cpu": "Apple M5",
+    "heapMeasured": true,
+    "quick": false,
+    "date": "2026-12-07"
+  },
+  "rows": [
+    {
+      "algorithm": "fugue",
+      "clients": 2,
+      "rounds": 200,
+      "roundP50Ms": 0.097,
+      "roundP99Ms": 0.582,
+      "wireBytesPerOp": 16.1,
+      "offlineEditsPerClient": 200,
+      "reconnectCatchUpMs": 2.46,
+      "converged": true
+    },
+    {
+      "algorithm": "fugue",
+      "clients": 4,
+      "rounds": 200,
+      "roundP50Ms": 0.223,
+      "roundP99Ms": 1.061,
+      "wireBytesPerOp": 16.8,
+      "offlineEditsPerClient": 200,
+      "reconnectCatchUpMs": 9.52,
+      "converged": true
+    },
+    {
+      "algorithm": "fugue",
+      "clients": 8,
+      "rounds": 200,
+      "roundP50Ms": 0.52,
+      "roundP99Ms": 2.509,
+      "wireBytesPerOp": 17.2,
+      "offlineEditsPerClient": 200,
+      "reconnectCatchUpMs": 24.78,
+      "converged": true
+    },
+    {
+      "algorithm": "rga",
+      "clients": 2,
+      "rounds": 200,
+      "roundP50Ms": 0.055,
+      "roundP99Ms": 0.224,
+      "wireBytesPerOp": 17.2,
+      "offlineEditsPerClient": 200,
+      "reconnectCatchUpMs": 2.25,
+      "converged": true
+    },
+    {
+      "algorithm": "rga",
+      "clients": 4,
+      "rounds": 200,
+      "roundP50Ms": 0.151,
+      "roundP99Ms": 0.724,
+      "wireBytesPerOp": 18,
+      "offlineEditsPerClient": 200,
+      "reconnectCatchUpMs": 5.33,
+      "converged": true
+    },
+    {
+      "algorithm": "rga",
+      "clients": 8,
+      "rounds": 200,
+      "roundP50Ms": 0.535,
+      "roundP99Ms": 2.33,
+      "wireBytesPerOp": 18.5,
+      "offlineEditsPerClient": 200,
+      "reconnectCatchUpMs": 22.31,
+      "converged": true
+    }
+  ]
+}
