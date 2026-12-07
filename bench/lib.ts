@@ -17,7 +17,7 @@ export async function loadTrace(name: string): Promise<Trace> {
   return { name, patches, endContent: t.endContent };
 }
 
-export const REPORTS = join(process.cwd(), "reports");
+export const REPORTS = process.env.REPORTS_DIR ?? join(process.cwd(), "reports");
 
 export function saveJson(name: string, data: unknown): void {
   mkdirSync(REPORTS, { recursive: true });
