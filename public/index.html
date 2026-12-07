@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>crdt-text-sync</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>crdt-text-sync</h1>
+      <p>Two replicas of one document, synced through the relay. Take either one offline, edit both, reconnect.</p>
+    </div>
+    <div class="controls">
+      <label>Algorithm
+        <select id="algorithm">
+          <option value="fugue">Fugue</option>
+          <option value="rga">RGA</option>
+        </select>
+      </label>
+      <button id="demo" type="button">Run interleaving demo</button>
+      <button id="theme" type="button" aria-label="Toggle dark mode">Dark</button>
+    </div>
+  </header>
+  <main id="panes"></main>
+  <section class="explain">
+    <h2>What the demo does</h2>
+    <p>Both replicas go offline. At the same position, Alice types <code>milk</code> and Bob types <code>eggs</code>, each one character at a time with the cursor held still (every character goes in front of the previous one). Then both reconnect. Fugue keeps each word in one piece; RGA orders the characters only by timestamp and shuffles them together.</p>
+    <p class="meta">Doc <code id="docname"></code> &middot; ops are sent as binary batches over one WebSocket per replica &middot; colours show who wrote each character.</p>
+  </section>
+  <template id="pane-tpl">
+    <article class="pane">
+      <div class="pane-head">
+        <span class="who"></span>
+        <span class="status"></span>
+        <label class="switch"><input type="checkbox" class="online" checked> online</label>
+      </div>
+      <textarea spellcheck="false" rows="7"></textarea>
+      <div class="authors" aria-label="Text coloured by author"></div>
+      <div class="stats"></div>
+    </article>
+  </template>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
